@@ -1,0 +1,17 @@
+[general]
+default_shell = "bash"
+
+[keybindings]
+add_group = "Ctrl+G"
+close_pane = "Ctrl+W"
+copy = "Ctrl+Shift+C"
+exit = "Ctrl+E"
+new_tab = "Ctrl+N"
+next_tab = "Ctrl+Tab"
+prev_tab = "Ctrl+Shift+Tab"
+rename_tab = "Ctrl+R"
+split_horizontal = "Ctrl+-"
+split_vertical = "Ctrl-\\"
+
+# Tab states akan diisi otomatis oleh aplikasi
+tabs = []
